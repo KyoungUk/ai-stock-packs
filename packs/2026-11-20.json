@@ -1,0 +1,21 @@
+{
+  "pack_date": "2026-11-20",
+  "generated_at": "2026-11-20T16:10:01.887531+09:00",
+  "schema_version": 3,
+  "market": {
+    "kospi_close": 4869.9599609375,
+    "kosdaq_close": 645.6799926757812,
+    "kospi_20d_change_pct": -12.26
+  },
+  "candidates": [],
+  "excluded": [],
+  "data_freshness": {
+    "list_shrs_date": "2026-11-18",
+    "list_shrs_age_days": 2,
+    "investor_flows_last": "2026-11-20",
+    "investor_flows_age_days": 0,
+    "warnings": [
+      "no_candidates"
+    ]
+  }
+}
